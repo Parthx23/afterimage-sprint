@@ -15,3 +15,5 @@ The game uses vanilla JavaScript, Canvas 2D, Web Audio and localStorage. It runs
 ## Background
 
 An earlier pre-event practice prototype explored adaptive pursuit in a maze. This sprint entry was written from an empty repo during the event, with new orbital gameplay, model, graphics and code. Built with Codex assistance.
+
+[Watch the 90-second demo](./Orbit-90.mp4) with automated gameplay and synthesized narration.
